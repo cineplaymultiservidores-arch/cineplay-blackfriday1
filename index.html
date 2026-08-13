@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cine Play - IPTV Premium | A partir de R$8,90</title>
+    <meta name="description" content="IPTV Premium com 5000+ canais e Filmes. A partir de R$8,90. Assine agora.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* TRAVA A TELA ENQUANTO NÃO COLOCAR O NOME */
+        body.travado { overflow: hidden; }
+        #popup-nome { display: flex !important; } /* FORÇA APARECER */
+    </style>
+</head>
+<body class="travado"> <!-- JÁ COMEÇA TRAVADO -->
+
+    <!-- POPUP NOME OBRIGATÓRIO -->
+    <div id="popup-nome">
+        <div class="popup-conteudo">
+            <h2>Bem-vindo à Cine Play! 👋</h2>
+            <p>Pra continuar, qual seu nome?</p>
+            <input type="text" id="inputNome" placeholder="Digite seu nome aqui" autofocus>
+            <button onclick="salvarNome()">ENTRAR NO SITE</button>
+        </div>
+    </div>
+
+    <!-- BARRA TOPO -->
+    <div class="barra-oferta">
+        🚨 PROMOÇÃO LIMITADA: A PARTIR DE R$8,90 - ACABA EM: <span id="contador"></span> 🚨
+    </div>
+
+    <!-- MENU -->
+    <nav id="navbar">
+        <div class="logo">CINE<span>PLAY</span></div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <div class="menu" id="menu-mobile">
+            <a href="#planos" onclick="toggleMenu()">Planos</a>
+            <a href="#canais" onclick="toggleMenu()">Canais</a>
+            <a href="#faq" onclick="toggleMenu()">FAQ</a>
+            <a onclick="abrirWhats('quero informações'); toggleMenu()" class="btn-contato">FALAR NO WHATS</a>
+        </div>
+    </nav>
+
+    <!-- BANNER PRINCIPAL -->
+    <header id="home">
+        <div class="hero-texto">
+            <h1 id="titulo-personalizado">A MELHOR IPTV DO BRASIL</h1>
+            <p>5.000+ Canais | Filmes e Séries | 4K | Sem Travamentos</p>
+            <a href="#planos" class="btn-cta">VER PLANOS E PREÇOS</a>
+        </div>
+    </header>
+
+    <!-- CANAIS -->
+    <section id="canais" class="canais">
+        <h2>MAIS DE 5.000 CANAIS LIBERADOS</h2>
+        <p>Todos os canais abertos, fechados, esportes, filmes e infantis em HD e 4K</p>
+        <div class="grid-canais">
+            <div class="canal-logo">GLOBO</div>
+            <div class="canal-logo">SPORTV</div>
+            <div class="canal-logo">HBO</div>
+            <div class="canal-logo">DISCOVERY</div>
+            <div class="canal-logo">CARTOON</div>
+            <div class="canal-logo">TELECINE</div>
+        </div>
+    </section>
+
+    <!-- PLANOS -->
+    <section id="planos" class="planos">
+        <h2>ESCOLHA SEU PLANO</h2>
+        <div class="grid-planos">
+            <div class="plano">
+                <h3>1 Mês</h3>
+                <p class="preco">R$8<span>,90</span></p>
+                <ul>
+                    <li>5.000 Canais</li>
+                    <li>Filmes e Séries</li>
+                    <li>Suporte 24h</li>
+                    <li>2 Dispositivos</li>
+                </ul>
+                <a onclick="abrirWhats('quero plano de 1 mes')" class="btn-plano">ASSINAR AGORA</a>
+            </div>
+            <div class="plano destaque">
+                <span class="mais-vendido">MAIS VENDIDO</span>
+                <h3>2 Meses</h3>
+                <p class="preco">R$19<span>,60</span></p>
+                <ul>
+                    <li>5.000 Canais</li>
+                    <li>Filmes e Séries</li>
+                    <li>Suporte 24h</li>
+                    <li>2 Dispositivos</li>
+                    <li><strong>ECONOMIZE R$2,20</strong></li>
+                </ul>
+                <a onclick="abrirWhats('quero plano de 2 meses')" class="btn-plano">PEGAR OFERTA</a>
+            </div>
+            <div class="plano">
+                <h3>3 Meses</h3>
+                <p class="preco">R$29<span>,40</span></p>
+                <ul>
+                    <li>5.000 Canais</li>
+                    <li>Filmes e Séries</li>
+                    <li>Suporte 24h</li>
+                    <li>2 Dispositivos</li>
+                    <li><strong>ECONOMIZE R$6,30</strong></li>
+                </ul>
+                <a onclick="abrirWhats('quero plano de 3 meses')" class="btn-plano">ASSINAR AGORA</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="depoimentos">
+        <h2>QUEM JÁ É CINE PLAY APROVA</h2>
+        <div class="grid-depo">
+            <div class="depo"><p>"Nunca mais tive problema. Roda liso na minha Smart TV."</p><span>- Carlos S.</span></div>
+            <div class="depo"><p>"Melhor custo benefício. Tem todos os canais de futebol."</p><span>- Fernanda R.</span></div>
+            <div class="depo"><p>"Suporte responde na hora. Recomendo demais!"</p><span>- João P.</span></div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq">
+        <h2>PERGUNTAS FREQUENTES</h2>
+        <div class="pergunta"><h3>Como funciona? <span>+</span></h3><p>Após o pagamento você recebe login e senha na hora pra usar em 2 aparelhos.</p></div>
+        <div class="pergunta"><h3>Funciona na Smart TV? <span>+</span></h3><p>Sim! Funciona em Smart TV, Celular, TV Box, Computador e Fire Stick.</p></div>
+        <div class="pergunta"><h3>Tem teste grátis? <span>+</span></h3><p>Sim! Fale com a gente no WhatsApp e peça 3 horas de teste grátis.</p></div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>CINE PLAY © 2026 - Todos os direitos reservados.</p>
+        <p>Suporte: (11) 94351-0381</p>
+    </footer>
+
+    <!-- BOTÃO WHATSAPP -->
+    <a onclick="abrirWhats('olá')" class="whatsapp-float">💬</a>
+
+<script>
+    // CONTADOR REGRESSIVO
+    const dataFinal = new Date().getTime() + (2 * 24 * 60 * 60 * 1000);
+    setInterval(function() {
+        const agora = new Date().getTime();
+        const distancia = dataFinal - agora;
+        const horas = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutos = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
+        const segundos = Math.floor((distancia % (1000 * 60)) / 1000);
+        document.getElementById("contador").innerHTML = horas + "h " + minutos + "m " + segundos + "s ";
+    }, 1000);
+
+    // MENU MOBILE
+    function toggleMenu() {
+        document.getElementById('menu-mobile').classList.toggle('active');
+    }
+
+    // POPUP NOME OBRIGATÓRIO
+    function salvarNome() {
+        const nome = document.getElementById('inputNome').value;
+        if(nome.trim() !== "") {
+            localStorage.setItem('nomeUsuario', nome);
+            document.getElementById('titulo-personalizado').innerText = nome + ", SUA TV MERECE O MELHOR";
+            document.getElementById('popup-nome').style.display = 'none';
+            document.body.classList.remove('travado'); // DESTRAVA A TELA
+        } else {
+            alert("Por favor, digite seu nome para continuar!");
+        }
+    }
+    
+    // VERIFICA SE JÁ TEM NOME SALVO AO CARREGAR
+    window.addEventListener('load', function() {
+        const nomeSalvo = localStorage.getItem('nomeUsuario');
+        if(nomeSalvo) {
+            document.getElementById('popup-nome').style.display = 'none';
+            document.body.classList.remove('travado');
+            document.getElementById('titulo-personalizado').innerText = nomeSalvo + ", SUA TV MERECE O MELHOR";
+        }
+    });
+
+    // BOTÃO WHATSAPP
+    function abrirWhats(mensagem) {
+        const nome = localStorage.getItem('nomeUsuario') || 'Cliente';
+        const texto = `Olá! Meu nome é ${nome}. ${mensagem}`;
+        const numero = "5511943510381";
+        window.open(`https://wa.me/${numero}?text=${encodeURIComponent(texto)}`, '_blank');
+    }
+</script>
+
+</body>
+  </html>
